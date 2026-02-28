@@ -1,7 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Gaurav Ranadive | Data Scientist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -9,7 +15,7 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial;
+font-family:'Poppins',sans-serif;
 }
 
 body{
@@ -23,17 +29,18 @@ scroll-behavior:smooth;
 nav{
 position:fixed;
 width:100%;
-background:#020617;
+background:rgba(2,6,23,0.8);
+backdrop-filter:blur(10px);
 padding:15px;
 text-align:center;
-top:0;
+z-index:1000;
 }
 
 nav a{
 color:white;
 margin:15px;
 text-decoration:none;
-font-weight:bold;
+font-weight:500;
 }
 
 nav a:hover{
@@ -49,54 +56,75 @@ flex-direction:column;
 justify-content:center;
 align-items:center;
 text-align:center;
+background:linear-gradient(135deg,#020617,#0f172a);
 }
 
 .hero h1{
-font-size:45px;
+font-size:55px;
 color:#38bdf8;
 }
 
-.btn{
-background:#38bdf8;
-padding:12px 25px;
-border-radius:6px;
-color:black;
-margin-top:20px;
-text-decoration:none;
-font-weight:bold;
+.hero p{
+margin-top:10px;
+font-size:18px;
 }
 
-/* SECTIONS */
+.btn{
+margin-top:25px;
+padding:12px 28px;
+background:#38bdf8;
+color:black;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* SECTION */
 
 section{
-padding:80px 20px;
-max-width:1000px;
+padding:90px 20px;
+max-width:1100px;
 margin:auto;
 }
 
 h2{
 color:#38bdf8;
-margin-bottom:20px;
+margin-bottom:25px;
+text-align:center;
 }
 
-/* CARD */
+/* GLASS CARD */
 
 .card{
-background:#1e293b;
+background:rgba(30,41,59,0.6);
+backdrop-filter:blur(12px);
 padding:25px;
-margin:20px 0;
-border-radius:12px;
-transition:0.3s;
+margin:20px;
+border-radius:15px;
+transition:0.4s;
 }
 
 .card:hover{
-transform:scale(1.03);
+transform:translateY(-8px);
+}
+
+/* PROJECT GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
 }
 
 /* SKILLS */
 
 .skill{
-margin:10px 0;
+margin:12px 0;
 }
 
 .bar{
@@ -107,18 +135,20 @@ overflow:hidden;
 
 .progress{
 background:#38bdf8;
-padding:6px;
+padding:7px;
 }
 
 /* FOOTER */
 
 footer{
 text-align:center;
-padding:30px;
+padding:40px;
 background:#020617;
+margin-top:40px;
 }
 
 </style>
+
 </head>
 
 <body>
@@ -127,34 +157,46 @@ background:#020617;
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
 <a href="#projects">Projects</a>
-<a href="#certificates">Certificates</a>
 <a href="#contact">Contact</a>
 </nav>
 
+<!-- HERO -->
+
 <div class="hero">
 <h1>Gaurav Ranadive</h1>
-<h3>M.Tech Data Science Student</h3>
-<p>Machine Learning | AI | Data Analytics</p>
+<p>M.Tech Data Science | Machine Learning Engineer</p>
 
-<a class="btn" href="#" download>
-Download Resume
-</a>
+<a class="btn" href="#" download>Download Resume</a>
 </div>
+
+<!-- ABOUT -->
 
 <section id="about">
 <h2>About Me</h2>
+
 <div class="card">
 <p>
-I am a passionate Data Science postgraduate student at NMIMS University
-with strong expertise in Machine Learning, Data Analysis and AI solutions.
-I have hands-on experience in data preprocessing, feature engineering,
-predictive modeling and real-world analytics projects.
+I am a Data Science postgraduate at NMIMS University passionate about
+Machine Learning, Artificial Intelligence and analytics-driven solutions.
+I specialize in data preprocessing, predictive modeling,
+and real-world ML applications.
+</p>
+
+<p>
+My objective is to build intelligent systems that transform
+raw data into actionable business insights while continuously
+learning modern AI and cloud technologies.
 </p>
 </div>
+
 </section>
+
+<!-- SKILLS -->
 
 <section id="skills">
 <h2>Technical Skills</h2>
+
+<div class="card">
 
 <div class="skill">Python
 <div class="bar"><div class="progress" style="width:90%"></div></div>
@@ -172,66 +214,59 @@ predictive modeling and real-world analytics projects.
 <div class="bar"><div class="progress" style="width:85%"></div></div>
 </div>
 
+</div>
+
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
 <h2>Projects</h2>
 
+<div class="grid">
+
 <div class="card">
-<h3>Real-Time Weather Data System</h3>
-<p>
-Python application using Open-Meteo API to fetch real-time
-weather data including temperature and wind analytics.
-</p>
+<h3>Weather Data Retrieval System</h3>
+<p>Real-time weather analytics using Open-Meteo API and Python.</p>
+<a class="btn">GitHub</a>
 </div>
 
 <div class="card">
 <h3>Yoga Pose Detection</h3>
-<p>
-Machine learning based posture detection system providing
-real-time corrective feedback using body keypoints.
-</p>
+<p>ML-based posture correction using keypoint tracking.</p>
+<a class="btn">GitHub</a>
 </div>
 
 <div class="card">
 <h3>Movie Recommendation System</h3>
-<p>
-Personalized recommendation engine using NLP and
-machine learning similarity algorithms.
-</p>
+<p>Personalized recommendation engine using NLP & ML.</p>
+<a class="btn">GitHub</a>
+</div>
+
 </div>
 
 </section>
 
-<section id="certificates">
-<h2>Certificates & Courses</h2>
-
-<div class="card">
-✅ Kaggle – Computer Vision <br>
-✅ Kaggle – Deep Vision <br>
-✅ IBM Data Analytics <br>
-✅ AWS Cloud Practitioner (Pursuing)
-</div>
-
-</section>
+<!-- CONTACT -->
 
 <section id="contact">
 <h2>Contact</h2>
 
 <div class="card">
-📧 gauravrranadive@gmail.com <br>
-📞 +91 9325567738 <br>
+📧 gauravrranadive@gmail.com <br><br>
+📞 +91 9325567738 <br><br>
 📍 Mumbai, India <br><br>
 
-<a href="https://linkedin.com/in/gaurav-ranadive-b06558203">
-LinkedIn Profile
+<a class="btn" href="https://linkedin.com/in/gaurav-ranadive-b06558203">
+LinkedIn
 </a>
+
 </div>
 
 </section>
 
 <footer>
-<p>© 2026 Gaurav Ranadive | Data Science Portfolio</p>
+<p>© 2026 Gaurav Ranadive | Data Scientist Portfolio</p>
 </footer>
 
 </body>
