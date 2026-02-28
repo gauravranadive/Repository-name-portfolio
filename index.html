@@ -1,53 +1,238 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Gaurav Ranadive Portfolio</title>
+<title>Gaurav Ranadive | Data Scientist</title>
 
 <style>
-body{
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 font-family:Arial;
-background:#0f172a;
-color:white;
-text-align:center;
-padding:40px;
 }
+
+body{
+background:#020617;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+background:#020617;
+padding:15px;
+text-align:center;
+top:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+color:#38bdf8;
+}
+
+.btn{
+background:#38bdf8;
+padding:12px 25px;
+border-radius:6px;
+color:black;
+margin-top:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+/* CARD */
 
 .card{
 background:#1e293b;
-padding:20px;
-margin:20px;
-border-radius:10px;
+padding:25px;
+margin:20px 0;
+border-radius:12px;
+transition:0.3s;
 }
-</style>
 
+.card:hover{
+transform:scale(1.03);
+}
+
+/* SKILLS */
+
+.skill{
+margin:10px 0;
+}
+
+.bar{
+background:#334155;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress{
+background:#38bdf8;
+padding:6px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+</style>
 </head>
 
 <body>
 
-<h1>Gaurav Ramesh Ranadive</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Gaurav Ranadive</h1>
 <h3>M.Tech Data Science Student</h3>
+<p>Machine Learning | AI | Data Analytics</p>
 
-<div class="card">
+<a class="btn" href="#" download>
+Download Resume
+</a>
+</div>
+
+<section id="about">
 <h2>About Me</h2>
-<p>Passionate about Data Science, Machine Learning and AI.</p>
+<div class="card">
+<p>
+I am a passionate Data Science postgraduate student at NMIMS University
+with strong expertise in Machine Learning, Data Analysis and AI solutions.
+I have hands-on experience in data preprocessing, feature engineering,
+predictive modeling and real-world analytics projects.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+
+<div class="skill">Python
+<div class="bar"><div class="progress" style="width:90%"></div></div>
 </div>
 
-<div class="card">
-<h2>Skills</h2>
-<p>Python | SQL | Machine Learning | Power BI</p>
+<div class="skill">Machine Learning
+<div class="bar"><div class="progress" style="width:85%"></div></div>
 </div>
 
-<div class="card">
+<div class="skill">SQL
+<div class="bar"><div class="progress" style="width:80%"></div></div>
+</div>
+
+<div class="skill">Data Analysis
+<div class="bar"><div class="progress" style="width:85%"></div></div>
+</div>
+
+</section>
+
+<section id="projects">
 <h2>Projects</h2>
-<p>Movie Recommendation System</p>
-<p>Yoga Pose Detection</p>
-<p>Weather Data System</p>
+
+<div class="card">
+<h3>Real-Time Weather Data System</h3>
+<p>
+Python application using Open-Meteo API to fetch real-time
+weather data including temperature and wind analytics.
+</p>
 </div>
 
 <div class="card">
-<h2>Contact</h2>
-<p>Email: gauravrranadive@gmail.com</p>
+<h3>Yoga Pose Detection</h3>
+<p>
+Machine learning based posture detection system providing
+real-time corrective feedback using body keypoints.
+</p>
 </div>
+
+<div class="card">
+<h3>Movie Recommendation System</h3>
+<p>
+Personalized recommendation engine using NLP and
+machine learning similarity algorithms.
+</p>
+</div>
+
+</section>
+
+<section id="certificates">
+<h2>Certificates & Courses</h2>
+
+<div class="card">
+✅ Kaggle – Computer Vision <br>
+✅ Kaggle – Deep Vision <br>
+✅ IBM Data Analytics <br>
+✅ AWS Cloud Practitioner (Pursuing)
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="card">
+📧 gauravrranadive@gmail.com <br>
+📞 +91 9325567738 <br>
+📍 Mumbai, India <br><br>
+
+<a href="https://linkedin.com/in/gaurav-ranadive-b06558203">
+LinkedIn Profile
+</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Gaurav Ranadive | Data Science Portfolio</p>
+</footer>
 
 </body>
 </html>
